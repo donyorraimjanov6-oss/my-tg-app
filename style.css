@@ -1,0 +1,94 @@
+:root {
+    --bg-color: #0e1621; /* Глубокий тёмный как в ТГ */
+    --text-color: #ffffff;
+    --secondary-bg: #17212b;
+    --border-color: #242f3d;
+    --accent-color: #2481cc;
+}
+
+body {
+    margin: 0;
+    padding-bottom: 70px;
+    font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    padding: 15px;
+    background: var(--secondary-bg);
+    border-bottom: 1px solid var(--border-color);
+    text-align: center;
+}
+
+.logo { margin: 0; font-size: 20px; font-weight: bold; color: var(--accent-color); }
+
+.stories-container {
+    display: flex;
+    overflow-x: auto;
+    padding: 15px;
+    gap: 15px;
+    scrollbar-width: none;
+}
+
+.story-item {
+    min-width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    background: linear-gradient(45deg, #f09433, #dc2743);
+    padding: 2px;
+}
+
+.story-item img {
+    width: 100%; height: 100%;
+    border-radius: 50%;
+    border: 2px solid var(--bg-color);
+    object-fit: cover;
+}
+
+/* Карточки постов (те самые мини-окна) */
+.post-card {
+    background: var(--secondary-bg);
+    margin: 10px;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid var(--border-color);
+}
+
+.post-header {
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.post-user-avatar {
+    width: 35px; height: 35px;
+    border-radius: 50%;
+    background: var(--accent-color);
+}
+
+.video-container { width: 100%; background: #000; position: relative; }
+.post-video { width: 100%; display: block; }
+
+.post-info { padding: 12px; }
+.actions { font-size: 20px; margin-bottom: 8px; display: flex; gap: 15px; }
+
+.tab-bar {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    height: 60px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background: var(--secondary-bg);
+    border-top: 1px solid var(--border-color);
+}
+
+.nav-btn { background: none; border: none; font-size: 22px; cursor: pointer; }
+
